@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Grooves of Houston | Event Venue</title>
+<style>
+  body { font-family: Arial, sans-serif; margin:0; padding:0; color:#333; }
+  header { background:#111; color:#fff; padding:60px 20px; text-align:center; }
+  .section { padding:40px 20px; max-width:1000px; margin:auto; }
+  .section h2 { border-bottom:2px solid #e3e3e3; padding-bottom:10px; }
+  .services, .events { display:flex; gap:20px; flex-wrap:wrap; }
+  .card { flex:1 1 250px; padding:20px; border:1px solid #ddd; border-radius:8px; }
+  footer { background:#111; color:#fff; text-align:center; padding:20px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Grooves of Houston</h1>
+  <p>Houston’s Premier Event Venue & Nightlife Destination</p>
+</header>
+
+<section class="section">
+  <h2>About the Venue</h2>
+  <p>Grooves of Houston is a dynamic event venue with a full kitchen, multiple bars, private lounges, dance floor, and live entertainment space — perfect for celebrations, corporate events, brunches and more.</p>
+</section>
+
+<section class="section services">
+  <div class="card">
+    <h3>Event Spaces</h3>
+    <p>Private rooms, main lounge, stage, and VIP seating available.</p>
+  </div>
+  <div class="card">
+    <h3>Catering & Bar</h3>
+    <p>Full service kitchen and premium drink selections.</p>
+  </div>
+  <div class="card">
+    <h3>Entertainment</h3>
+    <p>Live music, DJs, comedy shows, and themed events.</p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Signature Events</h2>
+  <div class="events">
+    <div class="card">
+      <h4>Free Fridays</h4>
+      <p>Start your weekend with free entry and happy hour vibes.</p>
+    </div>
+    <div class="card">
+      <h4>Sunday Brunch</h4>
+      <p>Day party with DJs and brunch specials.</p>
+    </div>
+    <div class="card">
+      <h4>Live Shows</h4>
+      <p>Special appearances and themed nights all year round.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Contact & Booking</h2>
+  <p>📍 2300 Pierce Street, Houston, TX 77003</p>
+  <p>📞 Call/Text: 713-652-9900</p>
+  <p>🌐 <a href="https://groovesofhouston.com">groovesofhouston.com</a></p>
+</section>
+
+<footer>
+  <p>&copy; 2025 Grooves of Houston. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
